@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-25",
+ "repos": [
+  {
+   "name": "ai-agency-backend",
+   "html_url": "https://github.com/muhammadumer611/ai-agency-backend",
+   "description": null,
+   "language": "Python",
+   "pushed_at": "2026-07-19T05:29:18Z",
+   "size": 96,
+   "fork": false
+  },
+  {
+   "name": "Ai-Agency-Website",
+   "html_url": "https://github.com/muhammadumer611/Ai-Agency-Website",
+   "description": null,
+   "language": "JavaScript",
+   "pushed_at": "2026-07-19T04:21:11Z",
+   "size": 4402,
+   "fork": false
+  },
+  {
+   "name": "ai-data-cleaning-pipeline",
+   "html_url": "https://github.com/muhammadumer611/ai-data-cleaning-pipeline",
+   "description": "A professional data preprocessing and student grading system built using Python, Pandas, and NumPy. Features wide-format data pivoting, automated grading logic, and SGPA calculation",
+   "language": null,
+   "pushed_at": "2026-05-14T08:08:20Z",
+   "size": 0,
+   "fork": false
+  },
+  {
+   "name": "ai_chatBot",
+   "html_url": "https://github.com/muhammadumer611/ai_chatBot",
+   "description": null,
+   "language": "CSS",
+   "pushed_at": "2026-08-13T04:46:27Z",
+   "size": 14,
+   "fork": false
+  },
+  {
+   "name": "Apna-Darzi",
+   "html_url": "https://github.com/muhammadumer611/Apna-Darzi",
+   "description": "App for Darzi",
+   "language": "Kotlin",
+   "pushed_at": "2026-07-17T05:34:44Z",
+   "size": 264,
+   "fork": false
+  },
+  {
+   "name": "Birthday_website-",
+   "html_url": "https://github.com/muhammadumer611/Birthday_website-",
+   "description": null,
+   "language": "CSS",
+   "pushed_at": "2026-07-27T18:34:08Z",
+   "size": 304,
+   "fork": false
+  },
+  {
+   "name": "CRM-",
+   "html_url": "https://github.com/muhammadumer611/CRM-",
+   "description": null,
+   "language": "PHP",
+   "pushed_at": "2026-10-19T16:33:49Z",
+   "size": 2124,
+   "fork": false
+  },
+  {
+   "name": "ecom-sales-data-cleaning",
+   "html_url": "https://github.com/muhammadumer611/ecom-sales-data-cleaning",
+   "description": "advanced-data-cleaning-practice",
+   "language": "Python",
+   "pushed_at": "2026-05-21T11:11:41Z",
+   "size": 40319,
+   "fork": false
+  },
+  {
+   "name": "EdupredictAI",
+   "html_url": "https://github.com/muhammadumer611/EdupredictAI",
+   "description": null,
+   "language": null,
+   "pushed_at": "2026-09-01T16:53:36Z",
+   "size": 0,
+   "fork": false
+  },
+  {
+   "name": "FBM",
+   "html_url": "https://github.com/muhammadumer611/FBM",
+   "description": "Facebook Marketing App",
+   "language": "Python",
+   "pushed_at": "2026-08-23T18:59:55Z",
+   "size": 76,
+   "fork": false
+  },
+  {
+   "name": "fittrack",
+   "html_url": "https://github.com/muhammadumer611/fittrack",
+   "description": null,
+   "language": "Kotlin",
+   "pushed_at": "2026-07-17T05:44:39Z",
+   "size": 436,
+   "fork": false
+  },
+  {
+   "name": "HTML-CSS-Assignment",
+   "html_url": "https://github.com/muhammadumer611/HTML-CSS-Assignment",
+   "description": "Maliha Assigment",
+   "language": "HTML",
+   "pushed_at": "2026-07-17T05:24:55Z",
+   "size": 5,
+   "fork": false
+  },
+  {
+   "name": "Image_Compressor",
+   "html_url": "https://github.com/muhammadumer611/Image_Compressor",
+   "description": "A Python-based image compression tool built from scratch using Numpy and Singular Value Decomposition (SVD). Analyzes the trade-off between image quality and storage space.",
+   "language": "Python",
+   "pushed_at": "2026-05-11T17:01:09Z",
+   "size": 534,
+   "fork": false
+  },
+  {
+   "name": "Kings-Hostel-Backend",
+   "html_url": "https://github.com/muhammadumer611/Kings-Hostel-Backend",
+   "description": null,
+   "language": "Python",
+   "pushed_at": "2026-08-08T11:12:56Z",
+   "size": 142,
+   "fork": false
+  },
+  {
+   "name": "Kings-Hostel-Frontend",
+   "html_url": "https://github.com/muhammadumer611/Kings-Hostel-Frontend",
+   "description": null,
+   "language": "TypeScript",
+   "pushed_at": "2026-08-04T10:18:21Z",
+   "size": 213,
+   "fork": false
+  },
+  {
+   "name": "Kings-Hostel-Software",
+   "html_url": "https://github.com/muhammadumer611/Kings-Hostel-Software",
+   "description": null,
+   "language": "JavaScript",
+   "pushed_at": "2026-07-12T17:41:53Z",
+   "size": 59,
+   "fork": false
+  },
+  {
+   "name": "Library-Management-System",
+   "html_url": "https://github.com/muhammadumer611/Library-Management-System",
+   "description": null,
+   "language": "C#",
+   "pushed_at": "2026-07-17T05:38:11Z",
+   "size": 145,
+   "fork": false
+  },
+  {
+   "name": "Link-Shortener",
+   "html_url": "https://github.com/muhammadumer611/Link-Shortener",
+   "description": "Link Shortener Web based Project",
+   "language": "HTML",
+   "pushed_at": "2026-05-12T17:52:20Z",
+   "size": 13,
+   "fork": false
+  },
+  {
+   "name": "Machine-Learning-With-Scikit-Learn",
+   "html_url": "https://github.com/muhammadumer611/Machine-Learning-With-Scikit-Learn",
+   "description": null,
+   "language": "Jupyter Notebook",
+   "pushed_at": "2026-07-17T05:04:03Z",
+   "size": 144,
+   "fork": false
+  },
+  {
+   "name": "muhammadumer611",
+   "html_url": "https://github.com/muhammadumer611/muhammadumer611",
+   "description": null,
+   "language": null,
+   "pushed_at": "2026-12-25T10:05:20Z",
+   "size": 52,
+   "fork": false
+  },
+  {
+   "name": "muhammadumerportfolio",
+   "html_url": "https://github.com/muhammadumer611/muhammadumerportfolio",
+   "description": "Portfolio Web based project in HTML, CSS, Java Script ",
+   "language": null,
+   "pushed_at": "2026-05-06T16:47:49Z",
+   "size": 0,
+   "fork": false
+  },
+  {
+   "name": "Portfolio",
+   "html_url": "https://github.com/muhammadumer611/Portfolio",
+   "description": "Portfolio Web based project in HTML, CSS, Java Script",
+   "language": "HTML",
+   "pushed_at": "2026-03-10T04:17:55Z",
+   "size": 1884,
+   "fork": false
+  },
+  {
+   "name": "QR-Code-Based-Attendance-System",
+   "html_url": "https://github.com/muhammadumer611/QR-Code-Based-Attendance-System",
+   "description": null,
+   "language": "Kotlin",
+   "pushed_at": "2026-10-01T05:52:29Z",
+   "size": 73287,
+   "fork": false
+  },
+  {
+   "name": "roomify-studio",
+   "html_url": "https://github.com/muhammadumer611/roomify-studio",
+   "description": "A premium AI-powered 3D spatial design studio for interior design, furniture visualization, and real-estate experiences.",
+   "language": "TypeScript",
+   "pushed_at": "2026-10-04T15:41:44Z",
+   "size": 162,
+   "fork": false
+  },
+  {
+   "name": "Student-Management-System",
+   "html_url": "https://github.com/muhammadumer611/Student-Management-System",
+   "description": "Semester Project",
+   "language": "C#",
+   "pushed_at": "2026-07-17T05:40:17Z",
+   "size": 55,
+   "fork": false
+  },
+  {
+   "name": "Telco-Customer-Churn",
+   "html_url": "https://github.com/muhammadumer611/Telco-Customer-Churn",
+   "description": null,
+   "language": "Jupyter Notebook",
+   "pushed_at": "2026-07-17T04:48:53Z",
+   "size": 7067,
+   "fork": false
+  },
+  {
+   "name": "Umer-portfolio",
+   "html_url": "https://github.com/muhammadumer611/Umer-portfolio",
+   "description": "Portfolio",
+   "language": null,
+   "pushed_at": "2026-04-22T16:28:46Z",
+   "size": 0,
+   "fork": false
+  },
+  {
+   "name": "Zameen-Dost-CRM",
+   "html_url": "https://github.com/muhammadumer611/Zameen-Dost-CRM",
+   "description": null,
+   "language": "JavaScript",
+   "pushed_at": "2026-09-10T22:18:06Z",
+   "size": 595,
+   "fork": false
+  }
+ ]
+}

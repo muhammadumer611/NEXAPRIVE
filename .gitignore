@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Describe exposed private data. Keep private until it is cleaned.
+AUDIT.md
+NEEDS-FROM-UMER.md
+
+.data/
+src/generated/
